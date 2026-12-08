@@ -3,7 +3,7 @@ export const LOW_STOCK_ALERT_REASON = 'quantity < minimumStock'
 export const DEMO_USERS = [
   {
     id: 'U1',
-    name: 'Bipin Ghimire',
+    name: 'Dipen Thapa',
     email: 'admin@inventory.demo',
     password: 'Admin123',
     role: 'admin',
@@ -11,7 +11,7 @@ export const DEMO_USERS = [
   },
   {
     id: 'U2',
-    name: 'Dipen Thapa',
+    name: 'Bipin Ghimire',
     email: 'staff@inventory.demo',
     password: 'Staff123',
     role: 'staff',
@@ -34,6 +34,15 @@ export const DEMO_USERS = [
     title: 'Warehouse Staff',
   },
 ]
+
+export function syncDemoUserNames(users) {
+  if (!Array.isArray(users)) return users
+  return users.map((user) => {
+    const seed = DEMO_USERS.find((demo) => demo.id === user.id)
+    if (!seed || seed.name === user.name) return user
+    return { ...user, name: seed.name, title: seed.title }
+  })
+}
 
 export const DEMO_SUPPLIERS = [
   {

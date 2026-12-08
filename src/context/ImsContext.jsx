@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { createInitialState, DEFAULT_PRESET, PRESETS } from '../lib/data.js'
+import { createInitialState, DEFAULT_PRESET, PRESETS, syncDemoUserNames } from '../lib/data.js'
 import {
   addProduct as addProductFn,
   authenticate,
@@ -28,7 +28,7 @@ function readState() {
     if (!parsed || !Array.isArray(parsed.products) || !Array.isArray(parsed.users)) {
       return createInitialState(DEFAULT_PRESET)
     }
-    return parsed
+    return { ...parsed, users: syncDemoUserNames(parsed.users) }
   } catch {
     return createInitialState(DEFAULT_PRESET)
   }
