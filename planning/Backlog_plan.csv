@@ -1,0 +1,11 @@
+﻿Story,User story,Priority,Board list,Proposed lead,Proposed points,Excel case
+US01,"As an admin, I want to log in to the system so that I can securely access inventory information.",High,Sprint 1,Dipen,3,TC01
+US02,"As a staff member, I want to log in to the system so that I can perform assigned tasks.",High,Sprint 1,Bipin,3,TC02
+US03,"As an admin, I want to add new products so that I can maintain product records.",High,Sprint 1,Dipen,5,TC03
+US04,"As an admin, I want to update product details so that product information remains accurate.",Medium,Sprint 2,Dipen,3,TC04
+US05,"As a staff member, I want to record stock-in transactions so that newly received products are added to inventory.",High,Sprint 2,Bipin,5,TC05
+US06,"As a staff member, I want to record stock-out transactions so that removed products are deducted from inventory.",High,Sprint 2,Bipin,5,TC06
+US07,"As an admin, I want to receive low-stock notifications so that I can restock products on time.",Medium,Product Backlog,Dipen,3,TC07
+US08,"As a staff member, I want to record purchase details so that new purchases are tracked.",High,Product Backlog,Bipin,5,TC08
+US09,"As a staff member, I want to record sales transactions so that sold products are deducted from available stock.",High,Product Backlog,Bipin,8,TC09
+US10,"As an admin, I want to generate inventory reports so that I can monitor stock levels.",Low,Product Backlog,Dipen,5,TC10
